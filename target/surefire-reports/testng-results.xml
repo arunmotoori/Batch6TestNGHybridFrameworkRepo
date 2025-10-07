@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="16" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-01T21:22:49 IST" name="Suite" finished-at="2025-10-01T21:24:20 IST" duration-ms="90962">
+    <groups>
+    </groups>
+    <test started-at="2025-10-01T21:22:49 IST" name="Test" finished-at="2025-10-01T21:24:20 IST" duration-ms="90962">
+      <class name="tests.Login">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:24 IST" name="setup" finished-at="2025-10-01T21:23:26 IST" duration-ms="2770" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithValidCredentias(java.util.HashMap)[pri:1, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:26 IST" name="verifyLoginWithValidCredentias" data-provider="loginDataProvider" finished-at="2025-10-01T21:23:29 IST" duration-ms="2203" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Username=amotoorib6@gmail.com, Password=abcde}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithValidCredentias -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:29 IST" name="teardown" finished-at="2025-10-01T21:23:29 IST" duration-ms="317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:29 IST" name="setup" finished-at="2025-10-01T21:23:31 IST" duration-ms="2486" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithValidCredentias(java.util.HashMap)[pri:1, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:31 IST" name="verifyLoginWithValidCredentias" data-provider="loginDataProvider" finished-at="2025-10-01T21:23:33 IST" duration-ms="1646" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Username=vdb6@gmail.com, Password=fghij}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithValidCredentias -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:33 IST" name="teardown" finished-at="2025-10-01T21:23:33 IST" duration-ms="305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:33 IST" name="setup" finished-at="2025-10-01T21:23:36 IST" duration-ms="2591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithValidCredentias(java.util.HashMap)[pri:1, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:36 IST" name="verifyLoginWithValidCredentias" data-provider="loginDataProvider" finished-at="2025-10-01T21:23:38 IST" duration-ms="2081" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Username=tbb6@gmail.com, Password=klmno}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithValidCredentias -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:38 IST" name="teardown" finished-at="2025-10-01T21:23:38 IST" duration-ms="296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:38 IST" name="setup" finished-at="2025-10-01T21:23:41 IST" duration-ms="2355" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithInvalidCredentials()[pri:2, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:41 IST" name="verifyLoginWithInvalidCredentials" finished-at="2025-10-01T21:23:42 IST" duration-ms="1663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithInvalidCredentials -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:42 IST" name="teardown" finished-at="2025-10-01T21:23:43 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:43 IST" name="setup" finished-at="2025-10-01T21:23:45 IST" duration-ms="2755" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithInvalidEmailAndValidPassword()[pri:3, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:45 IST" name="verifyLoginWithInvalidEmailAndValidPassword" finished-at="2025-10-01T21:23:47 IST" duration-ms="2059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithInvalidEmailAndValidPassword -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:48 IST" name="teardown" finished-at="2025-10-01T21:23:48 IST" duration-ms="339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:48 IST" name="setup" finished-at="2025-10-01T21:23:50 IST" duration-ms="2515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithValidEmailAndInvalidPassword()[pri:4, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:50 IST" name="verifyLoginWithValidEmailAndInvalidPassword" finished-at="2025-10-01T21:23:52 IST" duration-ms="1748" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithValidEmailAndInvalidPassword -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:52 IST" name="teardown" finished-at="2025-10-01T21:23:52 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:52 IST" name="setup" finished-at="2025-10-01T21:23:55 IST" duration-ms="2774" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithoutEnteringAnyCredentials()[pri:5, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:55 IST" name="verifyLoginWithoutEnteringAnyCredentials" finished-at="2025-10-01T21:23:57 IST" duration-ms="1360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithoutEnteringAnyCredentials -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Login@67c27493]" started-at="2025-10-01T21:23:57 IST" name="teardown" finished-at="2025-10-01T21:23:57 IST" duration-ms="312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.Login -->
+      <class name="tests.Search">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Search@72967906]" started-at="2025-10-01T21:24:10 IST" name="setup" finished-at="2025-10-01T21:24:12 IST" duration-ms="2239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifySearchingWithExistingProductName()[pri:1, instance:tests.Search@72967906]" started-at="2025-10-01T21:24:12 IST" name="verifySearchingWithExistingProductName" finished-at="2025-10-01T21:24:13 IST" duration-ms="696" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchingWithExistingProductName -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Search@72967906]" started-at="2025-10-01T21:24:13 IST" name="teardown" finished-at="2025-10-01T21:24:13 IST" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Search@72967906]" started-at="2025-10-01T21:24:13 IST" name="setup" finished-at="2025-10-01T21:24:16 IST" duration-ms="2796" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifySearchingWithNonExistingProductName()[pri:2, instance:tests.Search@72967906]" started-at="2025-10-01T21:24:16 IST" name="verifySearchingWithNonExistingProductName" finished-at="2025-10-01T21:24:17 IST" duration-ms="898" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchingWithNonExistingProductName -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Search@72967906]" started-at="2025-10-01T21:24:17 IST" name="teardown" finished-at="2025-10-01T21:24:17 IST" duration-ms="632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Search@72967906]" started-at="2025-10-01T21:24:17 IST" name="setup" finished-at="2025-10-01T21:24:19 IST" duration-ms="1924" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifySearchingWithoutProvidingAnyProductName()[pri:3, instance:tests.Search@72967906]" started-at="2025-10-01T21:24:19 IST" name="verifySearchingWithoutProvidingAnyProductName" finished-at="2025-10-01T21:24:20 IST" duration-ms="527" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchingWithoutProvidingAnyProductName -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Search@72967906]" started-at="2025-10-01T21:24:20 IST" name="teardown" finished-at="2025-10-01T21:24:20 IST" duration-ms="215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.Search -->
+      <class name="tests.Logout">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Logout@1a482e36]" started-at="2025-10-01T21:23:57 IST" name="setup" finished-at="2025-10-01T21:23:59 IST" duration-ms="1831" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="logoutFromMyAccountDropMenu()[pri:1, instance:tests.Logout@1a482e36]" started-at="2025-10-01T21:23:59 IST" name="logoutFromMyAccountDropMenu" finished-at="2025-10-01T21:24:02 IST" duration-ms="3769" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutFromMyAccountDropMenu -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Logout@1a482e36]" started-at="2025-10-01T21:24:02 IST" name="teardown" finished-at="2025-10-01T21:24:03 IST" duration-ms="311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Logout@1a482e36]" started-at="2025-10-01T21:24:03 IST" name="setup" finished-at="2025-10-01T21:24:05 IST" duration-ms="2079" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="logoutFromRightColumnOptions()[pri:2, instance:tests.Logout@1a482e36]" started-at="2025-10-01T21:24:05 IST" name="logoutFromRightColumnOptions" finished-at="2025-10-01T21:24:09 IST" duration-ms="4452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutFromRightColumnOptions -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Logout@1a482e36]" started-at="2025-10-01T21:24:09 IST" name="teardown" finished-at="2025-10-01T21:24:10 IST" duration-ms="363" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.Logout -->
+      <class name="tests.Register">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Register@4fb61f4a]" started-at="2025-10-01T21:22:49 IST" name="setup" finished-at="2025-10-01T21:22:54 IST" duration-ms="4428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegisterAccountUsingMandatoryFields()[pri:1, instance:tests.Register@4fb61f4a]" started-at="2025-10-01T21:22:54 IST" name="verifyRegisterAccountUsingMandatoryFields" finished-at="2025-10-01T21:22:59 IST" duration-ms="4968" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisterAccountUsingMandatoryFields -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Register@4fb61f4a]" started-at="2025-10-01T21:22:59 IST" name="teardown" finished-at="2025-10-01T21:22:59 IST" duration-ms="405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Register@4fb61f4a]" started-at="2025-10-01T21:22:59 IST" name="setup" finished-at="2025-10-01T21:23:02 IST" duration-ms="2968" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegisteringAnAccountByProvidingAllTheFields()[pri:2, instance:tests.Register@4fb61f4a]" started-at="2025-10-01T21:23:02 IST" name="verifyRegisteringAnAccountByProvidingAllTheFields" finished-at="2025-10-01T21:23:07 IST" duration-ms="4780" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisteringAnAccountByProvidingAllTheFields -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Register@4fb61f4a]" started-at="2025-10-01T21:23:07 IST" name="teardown" finished-at="2025-10-01T21:23:07 IST" duration-ms="306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Register@4fb61f4a]" started-at="2025-10-01T21:23:07 IST" name="setup" finished-at="2025-10-01T21:23:10 IST" duration-ms="2731" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegisteringBySubscribingToNewsletter()[pri:3, instance:tests.Register@4fb61f4a]" started-at="2025-10-01T21:23:10 IST" name="verifyRegisteringBySubscribingToNewsletter" finished-at="2025-10-01T21:23:15 IST" duration-ms="5208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisteringBySubscribingToNewsletter -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Register@4fb61f4a]" started-at="2025-10-01T21:23:15 IST" name="teardown" finished-at="2025-10-01T21:23:15 IST" duration-ms="384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Register@4fb61f4a]" started-at="2025-10-01T21:23:15 IST" name="setup" finished-at="2025-10-01T21:23:18 IST" duration-ms="2668" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegistringByNotSubscribingToNewsletter()[pri:4, instance:tests.Register@4fb61f4a]" started-at="2025-10-01T21:23:18 IST" name="verifyRegistringByNotSubscribingToNewsletter" finished-at="2025-10-01T21:23:23 IST" duration-ms="5058" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegistringByNotSubscribingToNewsletter -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Register@4fb61f4a]" started-at="2025-10-01T21:23:23 IST" name="teardown" finished-at="2025-10-01T21:23:24 IST" duration-ms="392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.Register -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
